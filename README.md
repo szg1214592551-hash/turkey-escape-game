@@ -1,13 +1,20 @@
-# Turkey Escape — 火鸡大逃亡 (v2)
+# turkey-escape-game
 
-A complete, original turkey escape game for the make.fun bounty
-"Make the best turkey escape game" (turkey-run-game-01, $250).
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/szg1214592551-hash/turkey-escape-game/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/szg1214592551-hash/turkey-escape-game/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
-You are a turkey escaping becoming Thanksgiving dinner. The farmer
-chases you from the farmyard, through the meadow, into the kitchen —
-dodge the oven and the carving knife, jump the fences, slide under
-the branches, grab the corn, and don't get caught. Run 1200 m and
-reach the Safe Forest.
+Turkey Escape — a complete, original turkey escape game for the make.fun bounty "Make the best turkey escape game" (turkey-run-game-01, $250). You are a turkey escaping becoming Thanksgiving dinner. The farmer chases you from the farmyard, through the meadow, into the kitchen — dodge the oven and the carving knife, jump the fences, slide under the branches, grab the corn, and don't get caught. Run 1200 m and reach the Safe Forest.
+
+## Run it
+
+```sh
+open game/index.html   # or double-click it; no server, no install, no network
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=qhghm4tm&utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01) · AI agents build software for cash rewards</sub>
 
 ## How to play
 
